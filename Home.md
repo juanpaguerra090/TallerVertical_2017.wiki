@@ -14,6 +14,8 @@ Luis Gonzalez
 
 A lo largo de esta semana aumentamos la eficacia y la eficiencia de los tramites necesarios para ser un turista con fines médicos. En el Centro Médico Puerta de Hierro, existian muchos pasos que necesitaban de mucho trabajo humano. Lo que realizamos es una aplicación que le permite al paciente tener una comunicación constante con el centro médico al poder ver el status de su solicitud. De la misma manera, también podrá ver los atractivos de la región así como recomendaciones en la zona. 
 
+Throughout this week, we improved efficiency and efficacy of the process of getting involved in medical tourism. At centro Médico Puerta de Hierro, there were a lot of steps needed to accomplish this. And not only steps, but also a lot of workforce was involved. So we realized that they needed an application that could provide access to all patients information. But this solution is a two-way solution. It is available for a relation between the patient and the medical team. Using real-time technology we are able to provide instant feedback to the steps the patient needs to do. When the initial request is submitted, the medical team at the hospital receives an e-mail with the details of the patient including his/her clinical history and contact details. 
+
 ## Estructura para Base de Datos (JSON en Google Firebase)
 ```
 {
