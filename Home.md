@@ -17,30 +17,46 @@ A lo largo de esta semana aumentamos la eficacia y la eficiencia de los tramites
 ## Estructura para Base de Datos (JSON en Google Firebase)
 ```
 {
-  "doctors" : {
-    "0" : {
-      "area" : "Oncology",
-      "cedula" : "63695412",
-      "name" : "Juan Antonio Herrera"
-    }
-  },
+  "doctors" : [ {
+    "area" : "Oncology",
+    "cedula" : "2514789",
+    "nombre" : "Marco Antonio Herrera"
+  } ],
   "users" : {
-    "-KbHZCa11nHh9sWVZOVw" : {
+    "RCaaNtxzs7QVlwPsASrXFYSelCD2" : {
       "agenda" : {
-        "caso" : "false",
-        "evento" : "true",
-        "histMed" : "false",
-        "postop" : "false",
-        "preparacion" : "false",
-        "valoracion" : "true"
+        "caso" : {
+          "mensaje" : "",
+          "status" : "false"
+        },
+        "evento" : {
+          "cirugia" : "",
+          "doctor" : ""
+        },
+        "historial" : {
+          "status" : "false"
+        },
+        "postop" : {
+          "receta" : "",
+          "recomendaciones" : ""
+        },
+        "preparacion" : {
+          "fechaOficial" : "",
+          "recomendaciones" : ""
+        },
+        "validacion" : {
+          "admitido" : "No",
+          "observaciones" : "",
+          "status" : "false"
+        }
       },
       "datos" : {
-        "dob" : "29/08/1892",
-        "evento" : "Arthroscopy",
-        "nombre" : "John Smith",
-        "origen" : "Illinois",
-        "email" : "johnsmith@mailinator.com",
-        "psw" : "123456"
+        "dob" : "19/11/1993",
+        "email" : "juanpaguerra090@me.com",
+        "evento" : "Orthopedia",
+        "nombre" : "Juan Pablo",
+        "origen" : "Guadalajara",
+        "psw" : ""
       }
     }
   }
