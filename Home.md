@@ -1,0 +1,84 @@
+Welcome to the TallerVertical_2017 wiki!
+
+## Integrantes
+Héctor Arreola
+Michelle Martinez Lopez
+Daniel Contreras
+Juan Pablo Ramirez
+Gerardo Alapizco
+Paola Vázquez Casillas
+Danny Martínez
+Héctor Hurtado
+Luis Gonzalez
+
+
+## Estructura para Base de Datos (JSON en Google Firebase)
+```
+{
+  "doctors" : {
+    "0" : {
+      "area" : "Oncology",
+      "cedula" : "63695412",
+      "name" : "Juan Antonio Herrera"
+    }
+  },
+  "users" : {
+    "-KbHZCa11nHh9sWVZOVw" : {
+      "agenda" : {
+        "caso" : "false",
+        "evento" : "true",
+        "histMed" : "false",
+        "postop" : "false",
+        "preparacion" : "false",
+        "valoracion" : "true"
+      },
+      "datos" : {
+        "dob" : "29/08/1892",
+        "evento" : "Arthroscopy",
+        "nombre" : "John Smith",
+        "origen" : "Illinois",
+        "email" : "johnsmith@mailinator.com",
+        "psw" : "123456"
+      }
+    }
+  }
+}
+```
+
+## Bitácora de Avance
+#### Lunes
+* Planeación del proyecto y asentamiento de ideas. 
+* Familiarización con Ionic 
+* Implementación Inicial (Primeras pruebas)
+* Dinámica de Integración
+#### Martes
+* Creación de pantalla de inicio de sesión 
+* Creación del proyecto en Firebase
+* Primeros intentos de comunicación Firebase <-> Ionic
+#### Miércoles
+* Front-End Terminado
+* Comunicación exitosa Firebase <-> Ionic
+#### Jueves
+* Implementación de Firebase Authentication con correo/contraseña
+* Implementación de motor de búsqueda en AngularJS dentro de Firebase 
+* Creación de contenido
+* Integración de Google Maps API en el proyecto
+#### Viernes
+* The Pitch
+## Fotos
+## Actividades por integrante o el equipo en general
+* IONIC2 Framework 
+* Google Maps API
+* Google Analytics
+* AngularJS
+* Google Firebase
+
+## Profesores y Mentores que aportaron ideas y/o asesoría
+###### ISC
+* Edgar Gerardo Salinas
+* Ken Bauer
+* Martín Moscosa
+* Yolanda Cham Yuen
+###### LIN
+* Pille Kustala
+* Eileen Marie Daspro
