@@ -1,6 +1,7 @@
-Welcome to the TallerVertical_2017 wiki!
+#Taller Vertical 2017 
+##ISC-LIN  
 
-## Integrantes
+### Integrantes
 Héctor Arreola
 Michelle Martinez Lopez
 Daniel Contreras
